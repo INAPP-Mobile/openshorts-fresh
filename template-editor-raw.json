@@ -1,7 +1,8 @@
 {
   "GEMINI_API_KEY": {
-    "value": "your-gemini-api-key",
-    "description": "REQUIRED. Google Gemini API key for AI clip analysis, titles/thumbnails and voice-over. Get one at https://aistudio.google.com/apikey. Can also be passed per request via the X-Gemini-Key header."
+    "value": "",
+    "description": "REQUIRED. Google Gemini API key for AI clip analysis, titles/thumbnails and voice-over. Get one at https://aistudio.google.com/apikey. Can also be passed per request via the X-Gemini-Key header.",
+    "isOptional": false
   },
   "APIFY_TOKEN": {
     "value": "",
