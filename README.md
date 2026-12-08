@@ -2,6 +2,10 @@
 
 [![Deploy to Railway](https://railway.app/button.svg)](https://railway.com/deploy/openshorts-1)
 
+![OpenShorts clip editor](assets/screenshot.webp)
+
+*Screenshot from the upstream OpenShorts project.*
+
 OpenShorts turns long-form videos into viral vertical shorts. It offers three tools in one dashboard:
 
 1. **Clip Generator** — paste a YouTube URL, get AI-detected highlight clips cropped to 9:16.
