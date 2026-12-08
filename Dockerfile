@@ -43,7 +43,7 @@ WORKDIR /app
 # torch/torchvision from the CPU index above; everything else from PyPI.
 COPY requirements.txt ./
 RUN pip install --no-cache-dir \
-        torch torchvision --index-url https://download.pytorch.org/whl/cpu \
+        torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cpu \
     && pip install --no-cache-dir -r requirements.txt
 
 # Pre-download the YOLO model so job workers don't hit the network on first run.

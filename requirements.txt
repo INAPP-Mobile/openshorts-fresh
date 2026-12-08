@@ -1,11 +1,11 @@
 scenedetect==0.7.1
-ultralytics
+ultralytics==8.4.230
 tqdm
-yt-dlp
-faster-whisper
-google-genai
+yt-dlp==2026.12.6
+faster-whisper==1.2.1
+google-genai==3.8.0
 python-dotenv
-mediapipe==0.10.14
+mediapipe==0.10.21
 boto3
 
 fastapi
