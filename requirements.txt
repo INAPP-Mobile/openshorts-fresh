@@ -1,9 +1,9 @@
-scenedetect==0.7.1
-ultralytics==8.4.230
+scenedetect==0.7.4
+ultralytics==8.4.233
 tqdm
 yt-dlp==2026.12.6
 faster-whisper==1.2.1
-google-genai==3.8.0
+google-genai==3.9.0
 python-dotenv
 mediapipe==0.10.21
 boto3
